@@ -27,6 +27,12 @@ if __name__ == "__main__":
 
     facturas = [factura1, factura2, factura3, factura4]
 
+    factura_a = Factura("SA-010", "Bar Txoko", 1000)
+    factura_b = Factura("SA-010", "Bar Txoko", 1000)
+
+    print(factura_a == factura_b)  # ¿mismos datos?
+    print(factura_a is factura_b)
+
     total_facturas = 0
     num_grandes = 0
     for factura in facturas:
