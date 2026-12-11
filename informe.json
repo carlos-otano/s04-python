@@ -1,0 +1,14 @@
+{
+  "facturas_validas": 2,
+  "facturas_rechazadas": 4,
+  "errores": [
+    "Respuesta 3 [Pydantic]: 1 error(es) (cliente: Field required)",
+    "Respuesta 4 [Pydantic]: 2 error(es) (fecha: Input should be a valid date or datetime, day value is outside expected range, lineas.0.precio_unitario: Input should be greater than or equal to 0)",
+    "Factura 5 [JSON]: JSON inválido",
+    "Respuesta 6 [Negocio]: La factura debe tener un número que empiece con 'SA-'"
+  ],
+  "totales_por_cliente": {
+    "Bar Txoko": 284.95,
+    "Panadería Iruña": 165.0
+  }
+}
