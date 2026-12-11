@@ -7,7 +7,9 @@ authors = [
     { name = "Carlos Otaño", email = "367302440+carlos-otano@users.noreply.github.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "pydantic>=2.14.4",
+]
 
 [project.scripts]
 s04-python = "s04_python:main"
